@@ -1,0 +1,19 @@
+===============================================================
+Gobuster v3.6
+===============================================================
+[+] Url:                     http://10.0.0.5
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                /usr/share/wordlists/dirb/common.txt
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+/admin                (Status: 301) [Size: 178] [--> http://10.0.0.5/admin/]
+/backup               (Status: 403) [Size: 278]
+/config.php.bak       (Status: 200) [Size: 42]
+/images               (Status: 301) [Size: 179] [--> http://10.0.0.5/images/]
+/login                (Status: 200) [Size: 1532]
+/server-status        (Status: 403) [Size: 278]
+===============================================================
+Finished
+===============================================================

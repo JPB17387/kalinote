@@ -1,0 +1,14 @@
+- Nikto v2.5.0
+---------------------------------------------------------------------------
++ Target IP:          10.0.0.5
++ Target Hostname:    web01.internal
++ Target Port:        80
++ Start Time:         2026-07-01 10:00:00
+---------------------------------------------------------------------------
++ Server: nginx/1.24.0
++ /: The X-Content-Type-Options header is not set.
++ /admin/: Directory indexing found.
++ /config.php.bak: Backup file found, may contain sensitive information.
++ 7863 requests: 0 error(s) and 4 item(s) reported on remote host
++ End Time:           2026-07-01 10:04:12 (252 seconds)
+---------------------------------------------------------------------------
